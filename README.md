@@ -1,14 +1,6 @@
-REGISTER
-<img width="1366" height="768" alt="Screenshot 2026-11-24 105044" src="https://github.com/user-attachments/assets/4918af91-4950-48fa-94b9-bafa2009dd1f" />
-LOGIN
-<img width="1366" height="768" alt="Screenshot 2026-11-24 105344" src="https://github.com/user-attachments/assets/b9545837-12df-461f-a817-42d8c312e944" />
-Create Komik
-<img width="1366" height="768" alt="Screenshot 2026-11-24 105457" src="https://github.com/user-attachments/assets/e5c105ae-f429-44ff-b895-c7173f09a846" />
-Get Komik
-<img width="1366" height="768" alt="Screenshot 2026-11-24 105839" src="https://github.com/user-attachments/assets/6918322b-e556-4909-96d3-7616bae81614" />
-Get by ID
-<img width="1366" height="768" alt="Screenshot 2026-11-24 105927" src="https://github.com/user-attachments/assets/235844f8-5952-46ee-bf73-b6f60c57c8bf" />
-Put Komik
-<img width="1366" height="768" alt="Screenshot 2026-11-24 110009" src="https://github.com/user-attachments/assets/9e1a366d-62cd-4877-8ca7-ebf2a9a478aa" />
-Delete Komik
-<img width="1366" height="768" alt="Screenshot 2026-11-24 110047" src="https://github.com/user-attachments/assets/3fceee1d-b9cc-44a4-bc2f-a971cd0725bb" />
+<img width="1366" height="768" alt="Screenshot 2026-12-08 113637" src="https://github.com/user-attachments/assets/02b745d4-209e-4ad8-83e0-564da32533ec" />
+<img width="1366" height="768" alt="Screenshot 2026-12-08 113727" src="https://github.com/user-attachments/assets/3c1e770f-70a0-4f47-b6da-1cc2041be65d" />
+<img width="1366" height="768" alt="Screenshot 2026-12-08 113909" src="https://github.com/user-attachments/assets/e6bd8dbf-9c36-45e2-bdb6-f16e0f785280" />
+<img width="1366" height="768" alt="Screenshot 2026-12-08 113939" src="https://github.com/user-attachments/assets/f0fd34b4-d26e-45d7-adce-c7af93b4acdd" />
+<img width="1366" height="768" alt="Screenshot 2026-12-08 114004" src="https://github.com/user-attachments/assets/af78a2d3-43a1-4c02-843f-fdfc58a42712" />
+![Uploading Screenshot 2026-12-08 114025.png…]()
