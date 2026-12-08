@@ -14,7 +14,7 @@ const production = {
   dialect: "postgres",
   dialectOptions: {
     ssl: {
-      requiere: true,
+      require: true,
     }
   }
 };
@@ -22,4 +22,4 @@ const production = {
 module.exports = {
   development,
   production
-};      
+};
